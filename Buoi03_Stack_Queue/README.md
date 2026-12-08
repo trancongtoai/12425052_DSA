@@ -1,6 +1,6 @@
 # Buổi 03 – Stack và Queue
 
-Họ tên: [Điền Họ tên của bạn] · MSV: [Điền MSV của bạn]
+Họ tên: Trần Công Toại · MSV: 12425052
 
 ## Bài đã làm
 
